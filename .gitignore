@@ -64,9 +64,10 @@ vcpkg_installed/
 # debug information files
 *.dwo
 
-# test output & cache
-Testing/
-.cache/
+# Java build output
+bin/
 *.class
 *.jar
-*.exe
+
+# VS Code code-runner artifacts
+tempCodeRunnerFile.*
